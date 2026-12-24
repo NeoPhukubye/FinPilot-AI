@@ -156,7 +156,7 @@ export default function Payments() {
                     <button
                       onClick={() => handleCollect(payment)}
                       disabled={actionLoading === payment.id}
-                      className="px-3 py-1.5 bg-primary-600 text-white rounded-lg text-xs font-medium hover:bg-primary-700 disabled:opacity-50"
+                      className="px-3 py-1.5 bg-primary-700 text-white rounded-lg text-xs font-medium hover:bg-primary-800 disabled:opacity-50"
                     >
                       {actionLoading === payment.id ? 'Collecting...' : 'Collect Now'}
                     </button>
@@ -176,7 +176,7 @@ export default function Payments() {
       </div>
 
       {/* Powered by Pinch */}
-      <div className="text-center text-xs text-gray-400">
+      <div className="text-center text-xs text-gray-500">
         Payments powered by Pinch Payments — Australian payment infrastructure
       </div>
     </div>

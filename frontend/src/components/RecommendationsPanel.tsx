@@ -13,7 +13,7 @@ export default function RecommendationsPanel() {
     <div className="card">
       <div className="flex items-center justify-between mb-4">
         <h3 className="text-sm font-medium text-gray-500">Today's Priorities</h3>
-        <span className="text-xs text-gray-400">Updated just now</span>
+        <span className="text-xs text-gray-500">Updated just now</span>
       </div>
       <div className="space-y-3">
         {recommendations.map((rec, i) => (
