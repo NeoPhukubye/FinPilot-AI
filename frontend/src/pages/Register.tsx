@@ -147,7 +147,7 @@ export default function Register() {
 
             <button
               type="submit"
-              className="w-full mt-6 px-6 py-3 bg-primary-600 text-white rounded-lg font-medium hover:bg-primary-700 transition-colors"
+              className="w-full mt-6 px-6 py-3 bg-primary-700 text-white rounded-lg font-medium hover:bg-primary-800 transition-colors"
             >
               Create Account
             </button>
@@ -167,7 +167,7 @@ export default function Register() {
             </p>
             <button
               onClick={() => { setStep('type'); setForm(prev => ({ ...prev, accountType: null })) }}
-              className="px-6 py-3 bg-primary-600 text-white rounded-lg font-medium hover:bg-primary-700 transition-colors"
+              className="px-6 py-3 bg-primary-700 text-white rounded-lg font-medium hover:bg-primary-800 transition-colors"
             >
               Go to Dashboard
             </button>
